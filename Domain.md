@@ -1,0 +1,1 @@
+On 10/9/2021 the domain victoriaysoledad.art was bought. The next step would be to connect it after the website is done and the QA has been completed.
